@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 40">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#f0d290"/><stop offset="1" stop-color="#b88a2b"/></linearGradient></defs>
+  <text x="46" y="28" font-family="Poppins, Arial" font-size="18" fill="url(#g)" font-weight="800">Cafe Italia</text>
+  <g transform="translate(6,6)" fill="none" stroke="url(#g)" stroke-width="2">
+    <path d="M0 10h30v10a6 6 0 0 1 -6 6H6a6 6 0 0 1 -6 -6z"/>
+    <path d="M30 12h6a5 5 0 0 1 0 10h-6" />
+    <path d="M10 0c0 4 6 4 6 8s-6 4 -6 8" />
+  </g>
+</svg>
